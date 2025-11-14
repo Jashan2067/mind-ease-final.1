@@ -35,7 +35,7 @@ function setupMediaControls() {
   });
 }
 
-// -------------------- MEDITATION TIMER --------------------
+// MEDITATION TIMER
 const startBtn = document.getElementById("startMeditation");
 let interval;
 let seconds = 300;
@@ -52,7 +52,7 @@ if (startBtn) {
       display.textContent = formatTime(seconds);
       if (seconds <= 0) {
         clearInterval(interval);
-        display.textContent = "✅ Time's up! Great job staying mindful!";
+        display.textContent = "Time's up! Great job staying mindful!";
       }
     }, 1000);
   });
@@ -63,7 +63,7 @@ function resetMeditationTimer() {
   const display = document.getElementById("timerDisplay");
   if (display) {
     seconds = 300;
-    display.textContent = "⏸️ Meditation stopped. Please start again.";
+    display.textContent = " Meditation stopped. Please start again.";
   }
 }
 
@@ -77,7 +77,7 @@ function formatTime(seconds) {
   return `⏳ ${min}:${sec < 10 ? "0" : ""}${sec}`;
 }
 
-// -------------------- JOURNAL SYSTEM --------------------
+//JOURNAL SYSTEM
 const input = document.getElementById("journalInput");
 const saveBtn = document.getElementById("saveJournal");
 const clearBtn = document.getElementById("clearJournals");
@@ -135,7 +135,7 @@ function deleteJournal(index) {
   loadJournals();
 }
 
-// -------------------- CHART + INSIGHTS --------------------
+// CHART + INSIGHTS 
 function setupChart() {
   const ctx = document.getElementById("moodChart");
   if (!ctx) return;
@@ -143,7 +143,7 @@ function setupChart() {
   new Chart(ctx, {
     type: "line",
     data: {
-      labels: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      labels: ["2", "4", "6", "8", "10", "12", "14"],
       datasets: [
         {
           label: "Mood Level (1–10)",
@@ -161,5 +161,5 @@ function setupChart() {
   });
 
   document.getElementById("insightBox").innerHTML =
-    "💡 Average mood: <b>7.3/10</b><br>Keep your positivity going strong 🌻";
+    " Average mood: <b>8/10</b><br>Keep your positivity going strong ";
 }
