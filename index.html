@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindEase - Your Mental Wellness Companion</title>
+  <link rel="icon" type="image/png" href="logo-1.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-content">
+      <img src="mind peace logo.png" alt="MindEase Logo" class="logo-img">
+      <h1 class="mind">MindEase</h1>
+    </div>
+    <p class="para">Your space for calm, positivity, and self-growth</p>
+
+    <nav>
+      <button class="tablink" onclick="openTab('songs')">Vibe Out</button>
+      <button class="tablink" onclick="openTab('videos')">Short Films</button>
+      <button class="tablink" onclick="openTab('articles')">Articles</button>
+      <button class="tablink" onclick="openTab('meditation')">Meditation</button>
+      <button class="tablink" onclick="openTab('journal')">Journal</button>
+      <button class="tablink" onclick="openTab('analysis')">Analytics</button>
+      <button class="tablink" onclick="window.location.href='survey.html'">Survey</button>
+    </nav>
+  </header>
+
+  <!-- SONGS -->
+  <section id="songs" class="tabcontent">
+    <h2>Cheerful Songs</h2>
+    <p>Listen and lift your mood!</p>
+    <ul>
+      <li>Happy Vibes <audio controls><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio></li>
+      <li>Good Energy <audio controls><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"></audio></li>
+      <li>Calm Breeze <audio controls><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"></audio></li>
+    </ul>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="tabcontent">
+    <h2>Feel-Good Films</h2>
+    <div class="video-container">
+      <video controls><source src="5.mp4" type="video/mp4"></video>
+      <video controls><source src="3.mp4" type="video/mp4"></video>
+      <video controls><source src="4.mp4" type="video/mp4"></video>
+      </div>
+      </section>
+
+  <!-- ARTICLES -->
+  <section id="articles" class="tabcontent">
+    <h2>Read & Reflect</h2>
+    <article>
+      <strong>“You can’t control the waves, but you can learn to surf.”</strong> — Jon Kabat-Zinn
+      <p>Explore articles about balance, focus, and emotional strength.</p>
+    </article>
+  </section>
+
+  <!-- MEDITATION -->
+  <section id="meditation" class="tabcontent">
+    <h2>Quick Calm</h2>
+    <p>Try this 5-minute mindful breathing session:</p>
+    <button id="startMeditation">Start 5 Min Timer</button>
+    <p id="timerDisplay"></p>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="tabcontent">
+    <h2>My Journal</h2>
+    <textarea id="journalInput" placeholder="Write your thoughts..."></textarea>
+    <button id="saveJournal">Save</button>
+    <button id="clearJournals">Clear All</button>
+    <ul id="journalList"></ul>
+  </section>
+
+  <!-- ANALYTICS -->
+  <section id="analysis" class="tabcontent">
+    <h2>Mood Insights</h2>
+    <canvas id="moodChart"></canvas>
+    <div id="insightBox"></div>
+  </section>
+
+  <footer>
+    <p>Made for mental wellness | 2025 MindEase | Made by BCM School Basant City</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #a8edea, #fed6e3);
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: white;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 0 0 20px 20px;
+  text-align: center;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  height: 200px;
+  padding-right: 50px;
+
+}
+
+.logo-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.mind {
+  font-size: 80px;
+  font-weight: 700;
+  color: #6a11cb;
+  margin: 0;
+}
+
+
+/* NAVIGATION */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #fff;
+  padding: 10px;
+  border-bottom: 2px solid #eee;
+}
+
+.tablink {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  margin: 5px;
+  padding: 10px 18px;
+  align-items: space-evenly;
+  border-radius: 25px;
+  width: 120px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tablink:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(37, 117, 252, 0.5);
+  background: white;
+  color:#6a11cb;
+  transition-duration:.6s;
+}
+
+/* CONTENT */
+.tabcontent {
+  display: none;
+  padding: 20px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* SONGS */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fff;
+  margin: 10px auto;
+  width: 90%;
+  max-width: 500px;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+audio {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* VIDEOS */
+.video-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+video {
+  width: 300px;
+  height: 170px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.vertical-video {
+  width: 400px;
+  height: 500px;
+  display: flex;
+  justify-content: space-evenly;
+  background-position: contain;
+  border-radius: top 12px;
+  gap: 300px;
+  padding-bottom: 180px;
+  margin-left:280px;
+  scale: 1.5;
+
+
+  
+}
+
+/* JOURNAL */
+textarea {
+  width: 90%;
+  max-width: 500px;
+  height: 100px;
+  border-radius: 10px;
+  padding: 10px;
+  font-family: inherit;
+  border: 1px solid #ccc;
+}
+
+.entry {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px auto;
+  max-width: 500px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* FOOTER */
+footer {
+  background: white;
+  padding: 15px;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #eee;
+  margin-top: 20px;
+}
+
+#insightBox {
+  background: #f0f8ff;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: 500;
+  margin: 15px auto;
+  width: 85%;
+  max-width: 500px;
+}
+#startMeditation{
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  margin: 5px;
+  padding: 10px 18px;
+  align-items: space-evenly;
+  border-radius: 25px;
+  width: 120px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+
+}
+#startMeditation:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(37, 117, 252, 0.5);
+  background: white;
+  color:#6a11cb;
+  transition-duration:.6s;
+}
+.journal-container {
+  width: 60%;
+  margin: 50px auto;
+  background: #f7f7f7;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg,  #6a11cb, #2575fc);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(37, 117, 252, 0.5);
+  background: white;
+  color:#6a11cb;
+  transition-duration:.6s;
+}
+
+#journalList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.journal-item {
+  background: #cfcbe2;
+  color: #46211a;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: red;
+}
